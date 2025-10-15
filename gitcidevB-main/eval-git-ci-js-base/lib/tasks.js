@@ -14,6 +14,7 @@ function toggleTask(id) {
 
   task.done = !task.done;
   return true;
+
 }
 
 function reset() {
