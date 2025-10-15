@@ -8,6 +8,13 @@ function getTasks() {
   return tasks;
 }
 
+function toggleTask(id) {
+  const task = tasks.find(t => t.id === id);
+  if (!task) return false;
+
+  task.done = !task.done;
+  return true;
+}
 
 function reset() {
   tasks = [];
@@ -15,3 +22,4 @@ function reset() {
 }
 
 module.exports = { getTasks, reset };
+
